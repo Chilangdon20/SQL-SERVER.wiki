@@ -1,8 +1,19 @@
+## MEDIDAS EN INFORMATICA
+
+* Bit = 0 ó 1
+* Byte = 8 bits
+* Kilobyte = 1024 bytes
+* Megabyte = 1024 kilobytes
+* Gigabyte = 1024 megabytes
+* Terabyte = 1024 gigabytes
+* Petabyte = 1024 terabytes
+
+
 # TIPOS DE DATOS - SQL SERVER
 A continuación os mostramos los tipos de datos que se pueden definir para este motor de base de datos (tanto para Microsoft SQL Server como para MSDE):
 
 
-## TIPOS DE DATOS STANDARD (Más utilizados)
+##  **ALGUNOS TIPOS DE DATOS STANDARD (Más utilizados)**
 
 
 * **Numéricos:**
